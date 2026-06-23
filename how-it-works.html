@@ -1,6 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <meta name="color-scheme" content="dark">
+  <style>
+    /* Critical dark theme — ensures Bolt renders correctly before external CSS loads */
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    html,body{background:#080f1a !important;color:#ffffff;font-family:'Jost',system-ui,sans-serif}
+    body{-webkit-font-smoothing:antialiased}
+  </style>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>How It Works | Epik Incentive Travel</title>
@@ -222,6 +229,8 @@
   </footer>
 
   <script>
+    if (history.scrollRestoration) history.scrollRestoration = 'manual';
+    window.scrollTo(0, 0);
     const header = document.getElementById('site-header');
     window.addEventListener('scroll', () => header.classList.toggle('scrolled', window.scrollY > 20));
     const hamburger = document.getElementById('hamburger-btn');
