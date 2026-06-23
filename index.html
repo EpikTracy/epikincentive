@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Corporate Incentive Travel | Epik Destinations</title>
+  <meta name="description" content="Specialized MICE incentive travel for high-performance organizations. Sandals & Beaches official partner." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    /* Photo grid */
+    .photo-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      grid-template-rows: 320px 240px;
+      gap: 4px;
+    }
+    .photo-grid-item {
+      background-size: cover;
+      background-position: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .photo-grid-item.tall { grid-row: 1 / 3; }
+    .photo-grid-caption {
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      padding: 1.25rem;
+      background: linear-gradient(to top, rgba(8,15,26,0.85) 0%, transparent 100%);
+      font-size: var(--text-xs);
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.75);
+    }
+    /* Industry pills */
+    .industry-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.75rem 1.25rem;
+      background: var(--glass-bg);
+      border: 1px solid var(--glass-border);
+      border-radius: var(--radius-pill);
+      font-size: var(--text-sm);
+      color: var(--text-secondary);
+      transition: all var(--duration-base) var(--ease-out);
+      text-decoration: none;
+    }
+    .industry-pill:hover {
+      background: var(--glass-bg-hover);
+      border-color: var(--accent-border);
+      color: var(--accent);
+    }
+    .industry-pill::before {
+      content: '';
+      width: 6px; height: 6px;
+      background: var(--accent);
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+    @media (max-width: 768px) {
+      .photo-grid {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 220px 220px 220px;
+      }
+      .photo-grid-item.tall { grid-row: auto; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ====== HEADER ====== -->
+  <header class="site-header" id="site-header">
+    <a href="index.html" style="display:flex;align-items:center;text-decoration:none;">
+      <img src="assets/logo-white-horizontal.png" alt="Epik Destinations" class="logo"
+           onerror="this.style.display='none';document.getElementById('logo-text').style.display='block'" />
+      <span id="logo-text" class="logo-fallback" style="display:none;">EPIK DESTINATIONS</span>
+    </a>
+    <nav>
+      <ul class="nav-desktop">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="how-it-works.html">How It Works</a></li>
+        <li><a href="industries.html">Industries</a></li>
+        <li><a href="epik-advantage.html">The Epik Advantage</a></li>
+        <li><a href="get-started.html" class="nav-cta-btn">Get Started</a></li>
+      </ul>
+    </nav>
+    <button class="hamburger-btn" id="hamburger-btn" aria-label="Open menu">&#9776;</button>
+  </header>
+
+  <nav class="mobile-nav" id="mobile-nav">
+    <button class="mobile-nav-close" id="mobile-nav-close">&times;</button>
+    <a href="index.html">Home</a>
+    <a href="how-it-works.html">How It Works</a>
+    <a href="industries.html">Industries</a>
+    <a href="epik-advantage.html">The Epik Advantage</a>
+    <a href="get-started.html">Get Started</a>
+  </nav>
+
+
+  <!-- ====== HERO ====== -->
+  <!-- REPLACE: Sandals luxury resort pool or beach photo -->
+  <section class="photo-bg heavy" style="
+    background-image: url('https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1920&q=80');
+    min-height: 100vh;
+    display: flex; align-items: center; justify-content: center;
+    text-align: center;
+    padding-top: var(--header-height);
+    padding-block: var(--section-py-lg);
+  ">
+    <div class="container">
+      <span class="eyebrow" style="font-size:var(--text-sm);margin-bottom:1.5rem;">Sandals &amp; Beaches Official Partner</span>
+      <h1 class="heading-display" style="margin-bottom:1.5rem;">
+        We'll Make<br>Your Trip <span class="accent">Epik</span>
+      </h1>
+      <p style="color:var(--text-secondary);font-size:var(--text-lg);max-width:50ch;margin:0 auto 1.5rem;line-height:var(--leading-body);">
+        Your top performers are being recruited right now. The companies keeping them aren't paying more — they're rewarding smarter. We build the Caribbean incentive program that makes staying the easy choice.
+      </p>
+      <p class="tagline" style="margin-bottom:3rem;">One Goal. Maximum ROI. Zero Guesswork.</p>
+      <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
+          <a href="how-it-works.html" class="btn btn-glass">See How It Works</a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ====== STATS BAR ====== -->
+  <section style="background:var(--bg-section);padding-block:3.5rem;">
+    <div class="container">
+      <ul style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1.25rem;list-style:none;text-align:center;">
+        <li class="glass" style="padding:1.75rem 1.25rem;">
+          <div class="stat-number">MICE</div>
+          <div class="stat-label">Specialists</div>
+        </li>
+        <li class="glass" style="padding:1.75rem 1.25rem;">
+          <div class="stat-number">0</div>
+          <div class="stat-label">Hidden Exposure</div>
+        </li>
+        <li class="glass" style="padding:1.75rem 1.25rem;">
+          <div class="stat-number">5%</div>
+          <div class="stat-label">Repeat Group Rebate</div>
+        </li>
+        <li class="glass" style="padding:1.75rem 1.25rem;">
+          <div class="stat-number">24/7</div>
+          <div class="stat-label">On-Resort Support</div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+
+  <!-- ====== WHY EPIK — over photo bg ====== -->
+  <!-- REPLACE: Sandals group event or private dinner photo -->
+  <section class="photo-bg" style="
+    background-image: url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1920&q=80');
+    padding-block: var(--section-py);
+  ">
+    <div class="container">
+      <div style="text-align:center;margin-bottom:3rem;">
+        <span class="eyebrow">Our Approach</span>
+        <h2 class="heading-section">MICE Groups Are Not<br><em class="accent" style="font-style:italic;">Social Groups</em></h2>
+        <div class="accent-rule"></div>
+      </div>
+      <ul style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.5rem;list-style:none;">
+        <li class="glass" style="padding:2rem;">
+          <div style="width:3rem;height:2px;background:var(--accent);margin-bottom:1.25rem;"></div>
+          <h3 style="font-family:var(--font-display);font-size:var(--text-xl);margin-bottom:0.75rem;">Corporate Investment Protection</h3>
+          <p style="color:var(--text-secondary);font-size:var(--text-sm);line-height:var(--leading-body);">We manage Cancellation and Attrition clauses, negotiate payment schedules, and protect your organization's cash flow. Corporate spending requires corporate-level protection.</p>
+        </li>
+        <li class="glass" style="padding:2rem;">
+          <div style="width:3rem;height:2px;background:var(--accent);margin-bottom:1.25rem;"></div>
+          <h3 style="font-family:var(--font-display);font-size:var(--text-xl);margin-bottom:0.75rem;">Strategic Venue Matching</h3>
+          <p style="color:var(--text-secondary);font-size:var(--text-sm);line-height:var(--leading-body);">We align the right Sandals or Beaches property to your specific business objective — high-energy celebration, focused planning, or VIP client entertainment. Not just availability.</p>
+        </li>
+        <li class="glass" style="padding:2rem;">
+          <div style="width:3rem;height:2px;background:var(--accent);margin-bottom:1.25rem;"></div>
+          <h3 style="font-family:var(--font-display);font-size:var(--text-xl);margin-bottom:0.75rem;">On-Resort Advocacy</h3>
+          <p style="color:var(--text-secondary);font-size:var(--text-sm);line-height:var(--leading-body);">We provide on-site support to manage check-in, run your hospitality desk, and handle operational demands. Your leadership stays focused on the team, not the logistics.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+
+  <!-- ====== RESORT PHOTO GRID ====== -->
+  <section style="background:var(--bg-deep);">
+    <div style="max-width:var(--container-max);margin:0 auto;padding-block:0.25rem 0;">
+      <div style="padding:var(--section-py) var(--container-px) 2rem;text-align:center;">
+        <span class="eyebrow">The Destination</span>
+        <h2 class="heading-section">The Caribbean.<br>All-Inclusive. <span class="accent">Exclusively Yours.</span></h2>
+        <div class="accent-rule"></div>
+        <p style="color:var(--text-secondary);max-width:55ch;margin:0 auto;">Sandals and Beaches Resorts set the standard for luxury all-inclusive. Your group gets all of it — plus the protections and VIP inclusions that only come through proper representation.</p>
+      </div>
+    </div>
+    <!-- PHOTO GRID — replace all 4 URLs with actual Sandals resort photos -->
+    <div class="photo-grid" style="max-width:var(--container-max);margin:0 auto;padding-inline:var(--container-px);">
+      <div class="photo-grid-item tall" style="background-image:url('https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&w=800&q=80');">
+        <!-- REPLACE: Sandals resort pool bar or main pool scene -->
+        <div class="photo-grid-caption">Luxury All-Inclusive Pool</div>
+      </div>
+      <div class="photo-grid-item" style="background-image:url('https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=800&q=80');">
+        <!-- REPLACE: Sandals resort aerial or beachfront -->
+        <div class="photo-grid-caption">Beachfront Suites</div>
+      </div>
+      <div class="photo-grid-item" style="background-image:url('https://images.unsplash.com/photo-1573843981267-be1999ff37cd?auto=format&fit=crop&w=800&q=80');">
+        <!-- REPLACE: Sandals overwater or ocean view -->
+        <div class="photo-grid-caption">Overwater Bungalows</div>
+      </div>
+      <div class="photo-grid-item" style="background-image:url('https://images.unsplash.com/photo-1529543544282-ea669407fca3?auto=format&fit=crop&w=800&q=80');">
+        <!-- REPLACE: Sandals private group dinner or cocktail reception -->
+        <div class="photo-grid-caption">Private Group Dining</div>
+      </div>
+      <div class="photo-grid-item" style="background-image:url('https://images.unsplash.com/photo-1502680390469-be75c86b636f?auto=format&fit=crop&w=800&q=80');">
+        <!-- REPLACE: Caribbean turquoise water or beach scene -->
+        <div class="photo-grid-caption">Caribbean Waters</div>
+      </div>
+    </div>
+    <div style="padding:2.5rem var(--container-px) 0;text-align:center;max-width:var(--container-max);margin:0 auto;">
+      <a href="epik-advantage.html" class="btn btn-glass">See What's Included for Your Group &rarr;</a>
+    </div>
+  </section>
+
+
+  <!-- ====== PULL QUOTE BREAK ====== -->
+  <!-- REPLACE: Sandals executive team/group leadership moment -->
+  <section class="photo-bg heavy" style="
+    background-image: url('https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=1920&q=80');
+    padding-block: 6rem;
+    text-align: center;
+  ">
+    <div class="container" style="max-width:800px;">
+      <p style="font-family:var(--font-display);font-style:italic;font-size:clamp(var(--text-2xl),4vw,var(--text-5xl));color:var(--text-primary);line-height:var(--leading-heading);margin-bottom:1.5rem;">
+        "When your investment matters,<br>representation matters."
+      </p>
+      <span class="tagline">Epik Destinations &mdash; Incentive Travel Division</span>
+    </div>
+  </section>
+
+
+  <!-- ====== INDUSTRIES ====== -->
+  <section class="section" style="background:var(--bg-section);">
+    <div class="container">
+      <div style="text-align:center;margin-bottom:3rem;">
+        <span class="eyebrow">Who We Serve</span>
+        <h2 class="heading-section">Industries We Scale</h2>
+        <div class="accent-rule"></div>
+        <p style="color:var(--text-secondary);max-width:52ch;margin:0 auto;">Targeting the high-performance sectors where incentive travel is a proven revenue driver.</p>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:0.75rem;justify-content:center;margin-bottom:2.5rem;">
+        <a href="industries.html" class="industry-pill">Real Estate &amp; Home Building</a>
+        <a href="industries.html" class="industry-pill">Agriculture &amp; Manufacturing</a>
+        <a href="industries.html" class="industry-pill">Medical Devices, Pharma &amp; Insurance</a>
+        <a href="industries.html" class="industry-pill">Professional Services: Legal, Education &amp; Tech</a>
+        <a href="industries.html" class="industry-pill">Automotive, Office Products &amp; Distribution</a>
+        <a href="get-started.html" class="industry-pill" style="border-color:var(--accent-border);color:var(--accent);">Your Industry &rarr;</a>
+      </div>
+      <p style="text-align:center;color:var(--text-muted);font-size:var(--text-sm);">Not seeing yours? <a href="get-started.html" style="color:var(--accent);text-decoration:none;">We build custom programs for any high-performance organization.</a></p>
+    </div>
+  </section>
+
+
+  <!-- ====== HOW IT WORKS — over photo bg ====== -->
+  <!-- REPLACE: Sandals resort with group activity or celebration photo -->
+  <section class="photo-bg" style="
+    background-image: url('https://images.unsplash.com/photo-1515187029135-18ee286d815b?auto=format&fit=crop&w=1920&q=80');
+    padding-block: var(--section-py);
+  ">
+    <div class="container">
+      <div style="text-align:center;margin-bottom:3rem;">
+        <span class="eyebrow">The Earn the Trip Strategy</span>
+        <h2 class="heading-section">How Your Program<br>Pays for Itself</h2>
+        <div class="accent-rule"></div>
+        <p style="color:var(--text-secondary);max-width:52ch;margin:0 auto;">Most organizations view travel as an expense. We view it as a self-funding marketing activity — funded by the incremental revenue your team generates chasing the trip.</p>
+      </div>
+      <ol style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.5rem;list-style:none;">
+        <li class="glass" style="padding:2rem;position:relative;overflow:hidden;">
+          <div class="pillar-number">01</div>
+          <h3 style="font-family:var(--font-display);font-size:var(--text-xl);margin-bottom:0.6rem;">Define the Qualification</h3>
+          <p style="color:var(--text-secondary);font-size:var(--text-sm);line-height:var(--leading-body);">We help you set a specific Qualification Period with measurable goals that create real, sustained motivation — not just a Q4 scramble.</p>
+        </li>
+        <li class="glass" style="padding:2rem;position:relative;overflow:hidden;">
+          <div class="pillar-number">02</div>
+          <h3 style="font-family:var(--font-display);font-size:var(--text-xl);margin-bottom:0.6rem;">Fund It with Performance</h3>
+          <p style="color:var(--text-secondary);font-size:var(--text-sm);line-height:var(--leading-body);">The trip is funded by incremental revenue generated as your team hits their targets. It's not a cost — it's a multiplier.</p>
+        </li>
+        <li class="glass" style="padding:2rem;position:relative;overflow:hidden;">
+          <div class="pillar-number">03</div>
+          <h3 style="font-family:var(--font-display);font-size:var(--text-xl);margin-bottom:0.6rem;">We Deliver the Experience</h3>
+          <p style="color:var(--text-secondary);font-size:var(--text-sm);line-height:var(--leading-body);">We handle every contract detail, negotiate your inclusions, and manage on-resort execution. You stay focused on your team.</p>
+        </li>
+      </ol>
+      <div style="text-align:center;margin-top:2.5rem;">
+        <a href="how-it-works.html" class="btn btn-glass">See the Full Strategy &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ====== VALUE STACK TEASER ====== -->
+  <section class="section" style="background:var(--bg-alt);">
+    <div class="container">
+      <div style="text-align:center;margin-bottom:3rem;">
+        <span class="eyebrow">10+ Room Groups Receive</span>
+        <h2 class="heading-section">The Corporate Value Stack</h2>
+        <div class="accent-rule"></div>
+      </div>
+      <ul style="display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.25rem;list-style:none;margin-bottom:2.5rem;">
+        <li class="glass" style="padding:1.5rem;display:flex;gap:1rem;align-items:start;">
+          <span style="color:var(--accent);font-size:var(--text-lg);line-height:1;flex-shrink:0;">&#10003;</span>
+          <div>
+            <strong style="font-family:var(--font-display);font-size:var(--text-lg);display:block;margin-bottom:0.25rem;">Private VIP Events</strong>
+            <p style="color:var(--text-muted);font-size:var(--text-sm);">Cocktail reception + private 2-hour group dinner, complimentary</p>
+          </div>
+        </li>
+        <li class="glass" style="padding:1.5rem;display:flex;gap:1rem;align-items:start;">
+          <span style="color:var(--accent);font-size:var(--text-lg);line-height:1;flex-shrink:0;">&#10003;</span>
+          <div>
+            <strong style="font-family:var(--font-display);font-size:var(--text-lg);display:block;margin-bottom:0.25rem;">Predictable Bottom Line</strong>
+            <p style="color:var(--text-muted);font-size:var(--text-sm);">Hotel taxes &amp; gratuities included — no budget creep</p>
+          </div>
+        </li>
+        <li class="glass" style="padding:1.5rem;display:flex;gap:1rem;align-items:start;">
+          <span style="color:var(--accent);font-size:var(--text-lg);line-height:1;flex-shrink:0;">&#10003;</span>
+          <div>
+            <strong style="font-family:var(--font-display);font-size:var(--text-lg);display:block;margin-bottom:0.25rem;">Built-in Business Support</strong>
+            <p style="color:var(--text-muted);font-size:var(--text-sm);">Meeting facilities + basic A/V complimentary</p>
+          </div>
+        </li>
+        <li class="glass" style="padding:1.5rem;display:flex;gap:1rem;align-items:start;">
+          <span style="color:var(--accent);font-size:var(--text-lg);line-height:1;flex-shrink:0;">&#10003;</span>
+          <div>
+            <strong style="font-family:var(--font-display);font-size:var(--text-lg);display:block;margin-bottom:0.25rem;">Dedicated Operational Hub</strong>
+            <p style="color:var(--text-muted);font-size:var(--text-sm);">Hospitality desk with in-house phone extension, easel &amp; markers</p>
+          </div>
+        </li>
+        <li class="glass" style="padding:1.5rem;display:flex;gap:1rem;align-items:start;">
+          <span style="color:var(--accent);font-size:var(--text-lg);line-height:1;flex-shrink:0;">&#10003;</span>
+          <div>
+            <strong style="font-family:var(--font-display);font-size:var(--text-lg);display:block;margin-bottom:0.25rem;">5% Performance Rebate</strong>
+            <p style="color:var(--text-muted);font-size:var(--text-sm);">Master account credit for annual repeat groups</p>
+          </div>
+        </li>
+        <li class="glass" style="padding:1.5rem;display:flex;gap:1rem;align-items:start;">
+          <span style="color:var(--accent);font-size:var(--text-lg);line-height:1;flex-shrink:0;">&#10003;</span>
+          <div>
+            <strong style="font-family:var(--font-display);font-size:var(--text-lg);display:block;margin-bottom:0.25rem;">Strategic ROI Curation</strong>
+            <p style="color:var(--text-muted);font-size:var(--text-sm);">Right property matched to your specific goal, not just availability</p>
+          </div>
+        </li>
+      </ul>
+      <div style="text-align:center;">
+        <a href="epik-advantage.html" class="btn btn-glass">See the Full Advantage &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ====== FULL-WIDTH CTA ====== -->
+  <!-- REPLACE: Sandals beach at sunset or aerial Caribbean photo -->
+  <section class="photo-bg heavy" style="
+    background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1920&q=80');
+    padding-block: var(--section-py-lg);
+    text-align: center;
+  ">
+    <div class="container">
+      <span class="eyebrow">The Math Works. The Question Is Whether You Act.</span>
+      <h2 class="heading-section" style="margin-bottom:1rem;">
+        Your Best People Are Worth<br>a <span class="accent">Caribbean Reward</span>
+      </h2>
+      <p style="color:var(--text-secondary);max-width:52ch;margin:0 auto 2.5rem;font-size:var(--text-lg);line-height:var(--leading-body);">
+        Companies using structured incentive travel see 3&times; higher revenue growth and an average ROI of 112%. Structured correctly, the trip funds itself — and the talent it retains is priceless. One conversation shows you exactly how.
+      </p>
+      <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
+          <a href="epik-advantage.html" class="btn btn-glass">The Epik Advantage</a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ====== FOOTER ====== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" style="display:inline-block;text-decoration:none;margin-bottom:1rem;">
+            <img src="assets/logo-white-horizontal.png" alt="Epik Destinations" style="height:44px;" onerror="this.style.display='none';this.nextElementSibling.style.display='block'" />
+            <span class="logo-fallback" style="display:none;">EPIK DESTINATIONS</span>
+          </a>
+          <p style="color:var(--text-muted);font-size:var(--text-sm);line-height:var(--leading-body);margin-bottom:1.5rem;">Specialized MICE incentive travel for high-performance organizations. Official Sandals &amp; Beaches partner.</p>
+          <div style="display:flex;flex-direction:column;gap:0.5rem;">
+            <a href="mailto:corporate@epikdestinations.com" style="color:var(--text-secondary);font-size:var(--text-sm);text-decoration:none;">corporate@epikdestinations.com</a>
+            <a href="tel:7124209656" style="color:var(--text-secondary);font-size:var(--text-sm);text-decoration:none;">712.420.9656</a>
+          </div>
+        </div>
+        <div style="display:flex;flex-direction:column;align-items:flex-end;justify-content:flex-end;gap:1rem;">
+          <div style="text-align:right;">
+            <p style="color:var(--text-muted);font-size:var(--text-xs);margin-bottom:0.5rem;">Corporate &amp; MICE Inquiries Welcome</p>
+            <a href="https://epikdestinations.com" style="color:var(--text-muted);font-size:var(--text-xs);text-decoration:none;letter-spacing:0.08em;text-transform:uppercase;">🌐 EpikDestinations.com</a>
+          </div>
+        </div>
+      </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Epik Incentive Travel &middot; All Rights Reserved</p>
+        <p>Powered by <a href="https://epikdestinations.com">Epik Destinations</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const header = document.getElementById('site-header');
+    window.addEventListener('scroll', () => header.classList.toggle('scrolled', window.scrollY > 20));
+    const hamburger = document.getElementById('hamburger-btn');
+    const mobileNav = document.getElementById('mobile-nav');
+    const closeBtn  = document.getElementById('mobile-nav-close');
+    hamburger.addEventListener('click', () => mobileNav.classList.add('open'));
+    closeBtn.addEventListener('click',  () => mobileNav.classList.remove('open'));
+    mobileNav.querySelectorAll('a').forEach(l => l.addEventListener('click', () => mobileNav.classList.remove('open')));
+  </script>
+</body>
+</html>
